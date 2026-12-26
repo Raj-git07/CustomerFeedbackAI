@@ -9,3 +9,6 @@ __pycache__/
 .vscode/
 .DS_Store
 data/*.csv
+data/processed/
+models/*.pkl
+models/*.keras
