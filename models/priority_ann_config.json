@@ -1,0 +1,16 @@
+{
+    "selected_model": "priority_combined_ann",
+    "use_metadata": true,
+    "classes": [
+        "High",
+        "Low",
+        "Medium"
+    ],
+    "input_features": [
+        "feedback_text",
+        "channel",
+        "customer_type",
+        "order_value",
+        "days_as_customer"
+    ]
+}

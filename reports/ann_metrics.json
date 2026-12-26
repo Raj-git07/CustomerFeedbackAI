@@ -1,0 +1,22 @@
+[
+    {
+        "model": "priority_text_ann",
+        "use_metadata": false,
+        "accuracy": 0.4650132860938884,
+        "precision": 0.43523822648324995,
+        "recall": 0.46316992262964957,
+        "f1": 0.43418181063205935,
+        "epochs_trained": 14,
+        "training_seconds": 21.947629100000086
+    },
+    {
+        "model": "priority_combined_ann",
+        "use_metadata": true,
+        "accuracy": 0.466784765279008,
+        "precision": 0.43656367570181215,
+        "recall": 0.4650586931589718,
+        "f1": 0.4348603218865541,
+        "epochs_trained": 8,
+        "training_seconds": 12.216948299999785
+    }
+]
