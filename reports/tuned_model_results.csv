@@ -1,0 +1,4 @@
+task,model,cv_f1,accuracy,precision,recall,f1,training_seconds,best_params
+sentiment,LogisticRegression,1.0,1.0,1.0,1.0,1.0,160.18226619999996,"{'classifier': LogisticRegression(max_iter=1000, random_state=42), 'classifier__C': 0.1, 'classifier__class_weight': None, 'tfidf__ngram_range': (1, 1)}"
+complaint_type,LogisticRegression,1.0,1.0,1.0,1.0,1.0,253.08353850000003,"{'classifier': LogisticRegression(max_iter=1000, random_state=42), 'classifier__C': 0.1, 'classifier__class_weight': None, 'tfidf__ngram_range': (1, 1)}"
+priority,MultinomialNB,0.4593668367064646,0.4738706820194863,0.4513003096731394,0.4720497376866413,0.4472990470264399,253.96054490000006,"{'classifier': MultinomialNB(), 'classifier__alpha': 0.1, 'tfidf__ngram_range': (1, 2)}"
