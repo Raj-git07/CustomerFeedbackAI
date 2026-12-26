@@ -1,14 +1,44 @@
-﻿.venv/
+# Python
 __pycache__/
-*.pyc
-.ipynb_checkpoints/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Testing
 .pytest_cache/
+.coverage
+htmlcov/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Environment variables
 .env
 .env.*
 !.env.example
+
+# IDE
 .vscode/
+.idea/
+
+# Operating systems
 .DS_Store
+Thumbs.db
+
+# Dataset
 data/*.csv
 data/processed/
-models/*.pkl
-models/*.keras
+
+# Intermediate model artifacts
+models/tfidf_vectorizer.pkl
+models/priority_ann.keras
+models/priority_ann_preprocessor.pkl
+
+# Logs
+*.log
